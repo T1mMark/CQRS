@@ -1,0 +1,7 @@
+package uz.booker.cqrs.service.account;
+
+import uz.booker.cqrs.domain.model.Account;
+import uz.booker.cqrs.service.QueryService;
+
+public interface AccountQueryService extends QueryService<Account> {
+}
